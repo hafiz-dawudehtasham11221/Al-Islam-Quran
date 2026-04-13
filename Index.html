@@ -1,0 +1,38 @@
+{
+  "name": "OfflineContent",
+  "type": "object",
+  "properties": {
+    "surah_number": {
+      "type": "integer",
+      "description": "Downloaded surah number"
+    },
+    "lesson_id": {
+      "type": "string",
+      "description": "Downloaded lesson ID"
+    },
+    "content_type": {
+      "type": "string",
+      "enum": [
+        "surah",
+        "lesson",
+        "page",
+        "audio"
+      ],
+      "description": "Type of downloaded content"
+    },
+    "size_mb": {
+      "type": "number",
+      "description": "Size in megabytes"
+    },
+    "downloaded_at": {
+      "type": "string",
+      "format": "date-time",
+      "description": "When content was downloaded"
+    },
+    "data": {
+      "type": "object",
+      "description": "Stored content data"
+    }
+  },
+  "required": []
+}
